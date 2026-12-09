@@ -44,7 +44,7 @@ jobs:
               curl --fail --silent --show-error "${url}" --output "${file}.tmp"
 
               echo "Formatting: ${file}"
-              jq . "${file}.tmp" > "${file}"
+              jq --sort-keys . "${file}.tmp" > "${file}"
               rm "${file}.tmp"
             done
           done
