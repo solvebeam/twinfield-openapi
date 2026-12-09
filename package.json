@@ -1,0 +1,33 @@
+{
+  "name": "@solvebeam/twinfield-openapi",
+  "version": "1.0.0",
+  "description": "The Twinfield REST API definitions (OpenAPI/Swagger 2.0), updated daily",
+  "keywords": [
+    "twinfield",
+    "api",
+    "accounting",
+    "openapi",
+    "swagger"
+  ],
+  "homepage": "https://github.com/solvebeam/twinfield-openapi",
+  "bugs": {
+    "url": "https://github.com/solvebeam/twinfield-openapi/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/solvebeam/twinfield-openapi.git"
+  },
+  "license": "MIT",
+  "author": "Remco Tolsma <remco@solvebeam.com>",
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/solvebeam"
+  },
+  "files": [
+    "accounting/",
+    "accounting2/"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
