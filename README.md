@@ -1,5 +1,11 @@
 # Twinfield REST API (OpenAPI)
 
+[![Sync](https://img.shields.io/github/actions/workflow/status/solvebeam/twinfield-openapi/sync.yml?branch=main&label=sync)](https://github.com/solvebeam/twinfield-openapi/actions/workflows/sync.yml)
+[![Last commit](https://img.shields.io/github/last-commit/solvebeam/twinfield-openapi)](https://github.com/solvebeam/twinfield-openapi/commits/main)
+[![License](https://img.shields.io/github/license/solvebeam/twinfield-openapi)](LICENSE)
+
+**See also:** [twinfield-wsdl](https://github.com/solvebeam/twinfield-wsdl) · [twinfield-php](https://github.com/solvebeam/twinfield-php) · [twinfield-js](https://github.com/solvebeam/twinfield-js)
+
 The Swagger 2.0 definitions of the Twinfield REST API, as the
 [Swagger UI](https://api.accounting.twinfield.com/Api/swagger/ui/index) loads them. A daily GitHub Action
 ([`.github/workflows/sync.yml`](.github/workflows/sync.yml)) downloads them, like the WSDL files in
